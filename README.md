@@ -89,7 +89,7 @@ AI-Task-Management-System
 ### Clone Repository
 
 ```bash
-git clone https://github.com/Chandini1214/AI-Task-Management-System.git
+git clone https://github.com/ManognaMopada25/Hod-Dashboard.git
 ```
 
 ### Install Dependencies
